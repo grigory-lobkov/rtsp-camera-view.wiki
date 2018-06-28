@@ -12,7 +12,7 @@ Download an "Onvif Device Manager" https://sourceforge.net/projects/onvifdm/
 
 Install it and run. It will show you the list of your Onvif sources. At the top of window, enter login username and password. Find and choose your NVR.
 
-You will see a lot of "Video Source01: CH01" with different numbers and description.
+You will see a lot of "Video Source01: CH01" with different numbers and description. If there is no channels, explore your NVR configuration and enable RTSP protocol first.
 
 Click "Live Video" on the desired channel. On the right you will see your channel video, below the video there is a string to connect your channel over RTSP.
 
