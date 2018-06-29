@@ -2,7 +2,7 @@
 
 To determine the IP address of your IP NVR, connect to your router and watch for DHCP client list.
 
-You should create an address reservation on router or config a static IP on your camera.
+You should create an address reservation on router or config a static IP on your NVR.
 
 
 
