@@ -1,6 +1,6 @@
 Sometimes VLC skip's key-frames, if it comes too long. VLC think's this packet is old, and don't show it. To camera and all network equipment it's easier to transfer constant bandwidth - key-frames makes an additional load to camera CPU and network and needs more time to deliver.
 
-And we may see pictures like this:
+As a result, we will see pictures like this:
 
 ![VLC RTSP ghosts](https://user-images.githubusercontent.com/36440722/54423867-772f3f00-4733-11e9-9f54-a9405fcc7f45.jpg)
 
